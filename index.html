@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kartu Natal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Mrs+Saint+Delafield&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <canvas id="snow"></canvas>
+
+  <main class="stage">
+    <!-- 1. AMPLOP TERTUTUP -->
+    <section class="envelope-scene">
+      <div class="envelope" id="envelope" title="Klik segel lilin untuk membuka surat">
+        <div class="env-pocket"></div>
+        <div class="env-fold-bottom"></div>
+        <div class="env-address">Untuk: Untuk seseorang</div>
+        <div class="env-flap"></div>
+        <div class="wax-seal" id="wax-seal">
+            <img src="./assets/images/wax-seal.png" alt="Segel amplop">
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. KARTU UCAPAN PRIBADI -->
+    <section class="card-scene">
+      <div class="card-outer">
+        <div class="card-paper">
+          <div class="card-left">
+            <div>
+              <h1 class="title-script">Merry Christmas</h1>
+              <div class="subtitle-ribbon">And Happy New Year</div>
+
+              <div class="dear-label">Dear,</div>
+              <!-- Ubah nama penerima di sini -->
+              <div class="recipient">Nove</div>
+
+              <!-- Ubah pesan pribadi Anda di sini -->
+              <p class="message">
+                Selamat Natal untukmu dan keluarga—turut berbahagia atas momen hangatnya. Di penghujung tahun ini, aku cuma ingin menitip doa baik: apa pun caramu memaknai Natal, semoga damainya ikut tinggal di harimu dan tahun depan selalu dipenuhi kesehatan serta ketenangan.
+              </p>
+            </div>
+
+            <!-- Ubah pengirim di sini -->
+            <div class="signature">Dengan hangat, Alranu</div>
+          </div>
+
+          <div class="card-right">
+            <!-- GANTI DENGAN LOGO ANDA:
+                 Hapus <div class="logo-monogram">...</div> lalu aktifkan <img> di bawah ini -->
+            <div class="logo-slot">
+                <img src="./assets/images/logo_saya.png" alt="Logo Saya">
+              <div class="logo-name">Alranu</div>
+            </div>
+
+            <!-- Ilustrasi Pohon Natal -->
+            <div class="tree">
+                <img src="./assets/images/tree.png" alt="Ilustrasi Pohon Natal">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-footer-actions">
+        <button class="btn-subtle" id="btn-refold" type="button">tutup</button>
+      </div>
+    </section>
+  </main>
+  <script src="./assets/script.js"></script>
+</body>
+</html>
